@@ -17,6 +17,7 @@ public class Doctor {
    private Integer id;
    private String name;
    private String specialization;
+
     private String phoneNumber;
     @OneToMany(mappedBy = "doctor",cascade = {CascadeType.PERSIST, CascadeType.MERGE})
     java.util.List<Appointment> appointments;
